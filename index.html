@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Task</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1>My Daily Task</h1>
+            <p> Organize your day, one task at a time.</p>
+        </div>
+    </header> 
+    
+    <!-- Main Content -->
+    <main class="container">
+
+        <!-- add a task section -->
+        <section class="task-from-section">
+
+            <h2> Add New Task</h2>
+            <from class="task-from">
+
+                <div class="from-group"> </div>
+                    <label for="task-title">Task Title</lable>
+                    <input
+                        type="text"
+                        id="task-title"
+                        name="task-title"
+                        placeholder="Enter Your Task"
+                        required
+                    >
+            </div>    
+
+            <div class="form-group">
+                <label for="due-date">Due Date</lable>
+                <input
+                    type="date"
+                    id="due-date"
+                    name="due-date"
+                    required
+                >    
+            </div>
+
+            <div class="from-group">
+                <label for="priority">Priority</label>
+
+                <select id="priority" name="priority">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>    
+            </div>
+
+            <button type="submit" class="add-btn">
+                + Add Task
+            </button>
+        </form>
+    </selection> 
+    
+    <!-- Task filter -->
+    <section class="filter-section">
+
+        <h2> Filter Tasks</h2>
+
+        <div class="filter-button">
+            <button type="button" class="filter-btn active-filter">
+                All
+            </button>
+
+            <button type="button" class="filter-btn">
+                Active
+            </button> 
+            
+            <button type="button" class="filter-btn">
+                Completed
+            </button>    
+        </div>
+    </section>
+
+    <!-- Task list  -->
+    <section class="task-list-section">
+
+        <h2> My Tasks </h2>
+
+        <ul class="task-list">
+
+            <!-- Task 1 -->
+            <li class="task-item">
+
+                <div class="task-info">
+                    <input type="checkbox" id="task1">
+
+                    <div class="task-details">
+                        <label for="task1">
+                            complete HTML Assaignment
+                        </label>
+                        
+                    <div class="task-meta">  
+                        <span class="priority high">
+                            high 
+                        </span>
+                        
+                        <spam class="due-date">
+                            Due: 26 Dec 2026
+                        </spam>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="task-actions">
+                <button type="button" class="edit-btn">Edit</button>
+                <button type="button" class="delet-btn">Delete</button>
+            </div>
+            
+        </li>
+        
+        <!-- Task 2 -->
+        <li class="task-item">
+
+            <div class="task-info">
+                <input type="checkbox" id="task2">
+
+                <div class="task-details">
+                    <label for="task2">
+                        Learn CSS Basics
+                    </label>
+                     
+                 <div class="task-meta">
+                                <span class="priority medium">
+                                    Medium
+                                </span>
+
+                                <span class="due-date">
+                                    Due: 27 Dec 2026
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="task-actions">
+                        <button type="button" class="edit-btn">Edit</button>
+                        <button type="button" class="delete-btn">Delete</button>
+                    </div>
+
+                </li>
+
+                <!-- Task 3 -->
+                <li class="task-item completed">
+
+                    <div class="task-info">
+                        <input type="checkbox" id="task3" checked>
+
+                        <div class="task-details">
+                            <label for="task3">
+                                Read Programming Notes
+                            </label>
+
+                            <div class="task-meta">
+                                <span class="priority low">
+                                    Low
+                                </span>
+
+                                <span class="due-date">
+                                    Due: 28 Dec 2026
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="task-actions">
+                        <button type="button" class="edit-btn">Edit</button>
+                        <button type="button" class="delete-btn">Delete</button>
+                    </div>
+
+                </li>
+
+                <!-- Task 4 -->
+                <li class="task-item">
+
+                    <div class="task-info">
+                        <input type="checkbox" id="task4">
+
+                        <div class="task-details">
+                            <label for="task4">
+                                Practice Git Commands
+                            </label>
+
+                            <div class="task-meta">
+                                <span class="priority high">
+                                    High
+                                </span>
+
+                                <span class="due-date">
+                                    Due: 29 Dec 2026
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="task-actions">
+                        <button type="button" class="edit-btn">Edit</button>
+                        <button type="button" class="delete-btn">Delete</button>
+                    </div>
+
+                </li>
+
+                <!-- Task 5 -->
+                <li class="task-item completed">
+
+                    <div class="task-info">
+                        <input type="checkbox" id="task5" checked>
+
+                        <div class="task-details">
+                            <label for="task5">
+                                Create GitHub Repository
+                            </label>
+
+                            <div class="task-meta">
+                                <span class="priority medium">
+                                    Medium
+                                </span>
+
+                                <span class="due-date">
+                                    Due: 30 Dec 2026
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="task-actions">
+                        <button type="button" class="edit-btn">Edit</button>
+                        <button type="button" class="delete-btn">Delete</button>
+                    </div>
+
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>
+            &copy; 2026 My Daily Tasks.
+            All Rights Reserved.
+        </p>
+    </footer>    
+
+</body>
+</html>
